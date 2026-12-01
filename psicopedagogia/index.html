@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');try{var a=JSON.parse(localStorage.getItem('cgt-a11y')||'{}');(a.on||[]).forEach(function(c){document.documentElement.classList.add('a11y-'+c)});if(a.fs)document.documentElement.style.setProperty('--fs',a.fs)}catch(e){}</script>
 </head>
 <body>
 
@@ -134,6 +134,25 @@
     </nav>
   </div>
 </footer>
+
+<div class="a11y" id="a11y">
+  <button class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="Herramientas de accesibilidad">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4" r="2.2"/><path d="M4 7.5c2.6.8 5.2 1.2 8 1.2s5.4-.4 8-1.2l.6 1.9c-2.1.7-4.3 1.1-6.6 1.3v3.6l2.3 7.2-1.9.6L12 15.2l-2.4 6.9-1.9-.6 2.3-7.2v-3.6c-2.3-.2-4.5-.6-6.6-1.3z"/></svg>
+  </button>
+  <div class="a11y-panel" id="a11yPanel" role="group" aria-labelledby="a11yTitle" hidden>
+    <p class="a11y-title" id="a11yTitle">Herramientas de accesibilidad</p>
+    <button type="button" data-a11y="bigger"><span aria-hidden="true">🔍+</span> Aumentar texto</button>
+    <button type="button" data-a11y="smaller"><span aria-hidden="true">🔍−</span> Disminuir texto</button>
+    <button type="button" data-a11y="grayscale" aria-pressed="false"><span aria-hidden="true">▥</span> Escala de grises</button>
+    <button type="button" data-a11y="contrast" aria-pressed="false"><span aria-hidden="true">◐</span> Alto contraste</button>
+    <button type="button" data-a11y="negative" aria-pressed="false"><span aria-hidden="true">👁</span> Contraste negativo</button>
+    <button type="button" data-a11y="light" aria-pressed="false"><span aria-hidden="true">💡</span> Fondo claro</button>
+    <button type="button" data-a11y="links" aria-pressed="false"><span aria-hidden="true">🔗</span> Subrayar enlaces</button>
+    <button type="button" data-a11y="readable" aria-pressed="false"><span aria-hidden="true">A</span> Fuente legible</button>
+    <button type="button" data-a11y="reset"><span aria-hidden="true">↺</span> Restablecer</button>
+  </div>
+</div>
+
 <a class="wa-float" href="https://wa.me/34643388646" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <script src="../site.js" defer></script>
