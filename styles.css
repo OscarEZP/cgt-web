@@ -305,6 +305,8 @@ p { margin: 0 0 1rem; }
 .footer-logo img { height: 58px; }
 .footer .legal { max-width: 1140px; margin: 36px auto 0; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, .15); display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .88rem; justify-content: space-between; }
 .footer .legal nav { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.footer .credit { max-width: 1140px; margin: 14px auto 0; font-size: .82rem; text-align: center; opacity: .85; }
+.footer .credit a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* Botón flotante de WhatsApp */
 .wa-float {
